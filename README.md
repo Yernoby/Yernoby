@@ -4,7 +4,7 @@
 
 # Hi, I'm Yernoby 👋
 
-**I make games with Godot.**
+**I make games with Godot, and im also a Pixel Artist and i know a bit of 3D modelling.**
 
 ![Godot](https://img.shields.io/badge/Godot-4-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white)
